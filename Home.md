@@ -42,6 +42,7 @@ Un **utilisateur** doit avoir au minimum :
 - Définir un **nombre ou pourcentage minimum** de membres pour proposer des créneaux communs (option dans la création d’évènement)
 - Pouvoir **afficher/masquer certains membres** dans la vue calendrier
 - Définir un **intervalle de temps global** pour l’évènement, afin que les membres n’entrent leurs disponibilités que dans cette limite
+- Lorsque le créneau de disponibilité commun est choisi, permettre de rajouter l'évènement dans son calendrier (google, outlook, proton, etc)
 
 ## 📜 Licence
 Ce projet est distribué sous licence **MIT**.
