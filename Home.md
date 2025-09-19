@@ -43,6 +43,7 @@ Un **utilisateur** doit avoir au minimum :
 - Pouvoir **afficher/masquer certains membres** dans la vue calendrier
 - Définir un **intervalle de temps global** pour l’évènement, afin que les membres n’entrent leurs disponibilités que dans cette limite
 - Lorsque le créneau de disponibilité commun est choisi, permettre de rajouter l'évènement dans son calendrier (google, outlook, proton, etc)
+- Pouvoir importer les évènements de non disponibilité depuis un calendrier externe (google, outlook, proton, etc...)
 
 ## 📜 Licence
 Ce projet est distribué sous licence **MIT**.
