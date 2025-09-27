@@ -38,6 +38,7 @@ Un **utilisateur** doit avoir au minimum :
   - Réduire l’intervalle si nécessaire
 
 ## 💡 Idées d’amélioration
+- Vue mensuelle (priorité post MVP)
 - **Sondage** pour choisir le créneau de disponibilité commun
 - Définir un **nombre ou pourcentage minimum** de membres pour proposer des créneaux communs (option dans la création d’évènement)
 - Pouvoir **afficher/masquer certains membres** dans la vue calendrier
