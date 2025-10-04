@@ -27,7 +27,7 @@ Un **utilisateur** doit avoir au minimum :
 - Création d’un **évènement** (nom* + description + durée minimale d’un créneau (valeur par défaut 1h) + plage de l’évènement* (avec limite de 6 mois))
 - Partage d’un évènement via **lien unique non indexé**
 - Participation :
-  - Si connecté, un utilisateur peut **rejoindre** une invitation via le lien ou juste l'ignorer
+  - Si connecté, un utilisateur peut **rejoindre** une invitation via le lien ou juste l'ignorer (avec login après avoir cliqué)
 - Gestion des créneaux :
   - Définir / modifier / supprimer ses créneaux de disponibilité via un **calendrier UX type Proton Calendar**
   - Voir les **disponibilités de tous les membres** ou uniquement les **créneaux communs** (switch de vue)
