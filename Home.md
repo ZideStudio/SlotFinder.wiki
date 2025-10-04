@@ -24,7 +24,7 @@ Un **utilisateur** doit avoir au minimum :
 - Avatar (par défaut via Gravatar, sinon scraping depuis le provider si possible)  
 
 ### 📅 Gestion des évènements
-- Création d’un **évènement** (nom* + durée minimale d’un créneau + plage de l’évènement)
+- Création d’un **évènement** (nom* + description + durée minimale d’un créneau (valeur par défaut 1h) + plage de l’évènement* (avec limite de 6 mois))
 - Partage d’un évènement via **lien unique non indexé**
 - Participation :
   - Si connecté, un utilisateur peut **rejoindre** une invitation via le lien ou juste l'ignorer
