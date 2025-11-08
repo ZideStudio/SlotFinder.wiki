@@ -48,6 +48,7 @@ Un **utilisateur** doit avoir au minimum :
 - Revoir la gestion des invitations afin de générer les liens d'invitation plutôt que de passer directement le lien de l'évènement pour le rejoindre
 - Description d'évènement en Wiziwig
 - Permettre d'upload son avatar 
+- Ajouter en fond sur le page Home des bulles style BD avec des phrases du style "On se prévoit quand un ciné ?"
 
 ## 📜 Licence
 Ce projet est distribué sous licence **MIT**.
