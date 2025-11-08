@@ -46,7 +46,8 @@ Un **utilisateur** doit avoir au minimum :
 - Lorsque le créneau de disponibilité commun est choisi, permettre de rajouter l'évènement dans son calendrier (google, outlook, proton, etc)
 - Pouvoir importer les évènements de non disponibilité depuis un calendrier externe (google, outlook, proton, etc...)
 - Revoir la gestion des invitations afin de générer les liens d'invitation plutôt que de passer directement le lien de l'évènement pour le rejoindre
-- description d'évènement en Wiziwig
+- Description d'évènement en Wiziwig
+- Permettre d'upload son avatar 
 
 ## 📜 Licence
 Ce projet est distribué sous licence **MIT**.
