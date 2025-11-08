@@ -45,6 +45,7 @@ Un **utilisateur** doit avoir au minimum :
 - Définir un **intervalle de temps global** pour l’évènement, afin que les membres n’entrent leurs disponibilités que dans cette limite
 - Lorsque le créneau de disponibilité commun est choisi, permettre de rajouter l'évènement dans son calendrier (google, outlook, proton, etc)
 - Pouvoir importer les évènements de non disponibilité depuis un calendrier externe (google, outlook, proton, etc...)
+- Revoir la gestion des invitations afin de générer les liens d'invitation plutôt que de passer directement le lien de l'évènement pour le rejoindre
 
 ## 📜 Licence
 Ce projet est distribué sous licence **MIT**.
