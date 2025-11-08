@@ -19,7 +19,7 @@ Simplicité, accessibilité, efficacité
 
 ## Promesse
 
-
+Fini les discussions interminables pour trouver une date : laissez-nous vous proposer les meilleurs créneaux communs
 
 ## Preuves
 
