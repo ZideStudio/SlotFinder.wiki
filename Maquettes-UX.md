@@ -22,7 +22,7 @@
 
 <img width="859" height="647" alt="image" src="https://github.com/user-attachments/assets/656ea8a4-faec-43fe-9909-d9cf0ee5a583" />
 
-<img width="871" height="661" alt="image" src="https://github.com/user-attachments/assets/5f4ba21e-b8a2-4758-be7f-0f1f8569c769" />
+<img width="899" height="677" alt="image" src="https://github.com/user-attachments/assets/16b9b017-8fb2-4a2c-b2b8-c4e7c1b4bbb7" />
 
 ## Events
 
