@@ -60,7 +60,7 @@
 
 ## My Account
 
-<img width="963" height="720" alt="image" src="https://github.com/user-attachments/assets/508fee75-a303-44a4-a39d-606f9868fe6d" />
+<img width="892" height="671" alt="image" src="https://github.com/user-attachments/assets/fa5b06f5-6c6f-41e6-8b82-f870200bb836" />
 
 ## Navbar
 
