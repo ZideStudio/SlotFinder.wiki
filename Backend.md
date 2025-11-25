@@ -3,6 +3,12 @@
 
 ## Slots
 
+### V1
+
+Enregistrement en base de donnée, puis envoie d'évènement (mise à jour de slots) via https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events/Using_server-sent_events
+
+### V2
+
 ```mermaid
 sequenceDiagram
     actor user as User
