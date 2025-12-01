@@ -13,10 +13,12 @@
 <img width="934" height="707" alt="image" src="https://github.com/user-attachments/assets/884cac0d-a41b-43b0-9977-57a509d16806" />
 
 <!--- signup -->
-<img width="920" height="800" alt="image" src="https://github.com/user-attachments/assets/2915e5f8-34d7-42f1-b914-b0ec636788f3" />
+<img width="915" height="793" alt="image" src="https://github.com/user-attachments/assets/9f3c6ba5-fbf4-4667-bbfd-1401992acf57" />
 
-<!--- update existing username -->
-<img width="919" height="651" alt="image" src="https://github.com/user-attachments/assets/604a7901-d9b3-4da6-ad37-552a6212a80b" />
+
+<!--- update profile -->
+<img width="917" height="710" alt="image" src="https://github.com/user-attachments/assets/2fbeabe4-8d33-44d8-b1bf-424530a2acb9" />
+
 
 ## Home
 
@@ -60,7 +62,7 @@
 
 ## My Account
 
-<img width="892" height="671" alt="image" src="https://github.com/user-attachments/assets/fa5b06f5-6c6f-41e6-8b82-f870200bb836" />
+<img width="891" height="669" alt="image" src="https://github.com/user-attachments/assets/35200b66-285d-4d0b-a59f-a91955a14b17" />
 
 ## Navbar
 
