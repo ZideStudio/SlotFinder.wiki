@@ -1,8 +1,8 @@
 # Maquettes UX
 
-## Landing
-
 `Fini les discussions interminables pour trouver une date : laissez-nous vous proposer les meilleurs créneaux communs.`
+
+## Welcome
 
 <img width="960" height="729" alt="image" src="https://github.com/user-attachments/assets/4f68833d-6cb8-4063-b474-2bd913fb69c0" />
 
@@ -20,7 +20,7 @@
 <img width="917" height="710" alt="image" src="https://github.com/user-attachments/assets/2fbeabe4-8d33-44d8-b1bf-424530a2acb9" />
 
 
-## Home
+## Dashboard
 
 <img width="859" height="647" alt="image" src="https://github.com/user-attachments/assets/656ea8a4-faec-43fe-9909-d9cf0ee5a583" />
 
