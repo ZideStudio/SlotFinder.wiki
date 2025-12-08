@@ -10,11 +10,15 @@
 ## Authentification
 
 <!--- signin -->
-<img width="934" height="707" alt="image" src="https://github.com/user-attachments/assets/884cac0d-a41b-43b0-9977-57a509d16806" />
+<img width="918" height="692" alt="image" src="https://github.com/user-attachments/assets/18b37fe8-fef9-4b25-b50a-da104b1a440e" />
 
 <!--- signup -->
 <img width="915" height="793" alt="image" src="https://github.com/user-attachments/assets/9f3c6ba5-fbf4-4667-bbfd-1401992acf57" />
 
+<!--- forgot password -->
+<img width="919" height="690" alt="image" src="https://github.com/user-attachments/assets/1755449e-1b8a-4b8e-8915-5f01112b4ad8" />
+
+<img width="919" height="691" alt="image" src="https://github.com/user-attachments/assets/862275f7-a010-4a2e-bfeb-85779415c9af" />
 
 <!--- update profile -->
 <img width="917" height="710" alt="image" src="https://github.com/user-attachments/assets/2fbeabe4-8d33-44d8-b1bf-424530a2acb9" />
@@ -38,11 +42,17 @@
 
 ### Edition (by owner)
 
-<img width="957" height="720" alt="image" src="https://github.com/user-attachments/assets/3dfc87a0-ec62-4248-a7d0-a28032e23522" />
+<img width="957" height="717" alt="image" src="https://github.com/user-attachments/assets/2b042ba6-0cd9-4d93-bff8-51910339997f" />
+
+### Retirer le créneau validé
+
+<img width="957" height="718" alt="image" src="https://github.com/user-attachments/assets/e8ec50f8-c9ef-436b-b03f-f7b6db5b003c" />
 
 ### Slot View
 
-<img width="964" height="725" alt="image" src="https://github.com/user-attachments/assets/8bfd0c5b-6176-4ddd-8dcc-33ff51db9c14" />
+<img width="964" height="726" alt="image" src="https://github.com/user-attachments/assets/c9d14d39-df3c-4c0d-9576-71f5a00094e2" />
+
+<img width="927" height="698" alt="image" src="https://github.com/user-attachments/assets/39b77bb9-af37-4394-a995-3fe30631fc54" />
 
 ### Users View
 
