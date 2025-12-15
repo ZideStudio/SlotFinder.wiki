@@ -42,7 +42,7 @@
 
 ### Edition (by owner)
 
-<img width="957" height="717" alt="image" src="https://github.com/user-attachments/assets/2b042ba6-0cd9-4d93-bff8-51910339997f" />
+<img width="860" height="708" alt="image" src="https://github.com/user-attachments/assets/5beb9421-73cd-485e-b287-95fcf6285443" />
 
 ### Retirer le créneau validé
 
