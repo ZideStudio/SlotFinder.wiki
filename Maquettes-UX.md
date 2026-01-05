@@ -64,7 +64,7 @@
 
 ### Lock Slot
 
-<img width="909" height="683" alt="image" src="https://github.com/user-attachments/assets/7bd5e479-bd49-43ca-8697-274eb2e4240f" />
+<img width="911" height="684" alt="image" src="https://github.com/user-attachments/assets/2ca22a70-7107-449e-aa27-19f0a62b730a" />
 
 ### Join
 
