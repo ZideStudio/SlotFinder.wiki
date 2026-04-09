@@ -44,7 +44,9 @@
 
 <img width="860" height="708" alt="image" src="https://github.com/user-attachments/assets/5beb9421-73cd-485e-b287-95fcf6285443" />
 
-### Retirer le créneau validé
+### Remove validated slot
+
+<img width="903" height="683" alt="image" src="https://github.com/user-attachments/assets/5c175a42-29a2-40bf-bbe9-7f0fc859898a" />
 
 <img width="957" height="718" alt="image" src="https://github.com/user-attachments/assets/e8ec50f8-c9ef-436b-b03f-f7b6db5b003c" />
 
@@ -64,7 +66,7 @@
 
 ### Lock Slot
 
-<img width="911" height="684" alt="image" src="https://github.com/user-attachments/assets/2ca22a70-7107-449e-aa27-19f0a62b730a" />
+<img width="910" height="684" alt="image" src="https://github.com/user-attachments/assets/bf03e22d-88f2-48d0-9a4e-fddd34689879" />
 
 ### Join
 
