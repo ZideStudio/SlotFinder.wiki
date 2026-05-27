@@ -4,31 +4,29 @@
 
 ## Welcome
 
-<img width="960" height="729" alt="image" src="https://github.com/user-attachments/assets/4f68833d-6cb8-4063-b474-2bd913fb69c0" />
-
+<img width="950" height="715" alt="image" src="https://github.com/user-attachments/assets/f0190fce-97ed-4425-9062-d0a3f7950dc1" />
 
 ## Authentification
 
 <!--- signin -->
-<img width="918" height="692" alt="image" src="https://github.com/user-attachments/assets/18b37fe8-fef9-4b25-b50a-da104b1a440e" />
+<img width="917" height="698" alt="image" src="https://github.com/user-attachments/assets/bb568026-81fd-4d9b-b7ae-5c5db8b612bf" />
 
 <!--- signup -->
-<img width="915" height="793" alt="image" src="https://github.com/user-attachments/assets/9f3c6ba5-fbf4-4667-bbfd-1401992acf57" />
+<img width="913" height="790" alt="image" src="https://github.com/user-attachments/assets/4761c95f-7cf3-44c8-a282-24a37fb31c60" />
 
 <!--- forgot password -->
-<img width="919" height="690" alt="image" src="https://github.com/user-attachments/assets/1755449e-1b8a-4b8e-8915-5f01112b4ad8" />
+<img width="917" height="689" alt="image" src="https://github.com/user-attachments/assets/e2d88838-b6b0-45d3-96ee-6857a6eade48" />
 
-<img width="919" height="691" alt="image" src="https://github.com/user-attachments/assets/862275f7-a010-4a2e-bfeb-85779415c9af" />
+<img width="919" height="689" alt="image" src="https://github.com/user-attachments/assets/8166afd7-065a-45f3-b16f-6df1671e4ef3" />
 
 <!--- update profile -->
 <img width="917" height="710" alt="image" src="https://github.com/user-attachments/assets/2fbeabe4-8d33-44d8-b1bf-424530a2acb9" />
 
-
 ## Dashboard
 
-<img width="859" height="647" alt="image" src="https://github.com/user-attachments/assets/656ea8a4-faec-43fe-9909-d9cf0ee5a583" />
+<img width="799" height="601" alt="image" src="https://github.com/user-attachments/assets/dd20aedc-4922-421a-8eaa-95dc20206615" />
 
-<img width="899" height="677" alt="image" src="https://github.com/user-attachments/assets/16b9b017-8fb2-4a2c-b2b8-c4e7c1b4bbb7" />
+<img width="897" height="673" alt="image" src="https://github.com/user-attachments/assets/324205cd-e6c1-4830-a85f-ad8e718fb43f" />
 
 ## Events
 
@@ -70,11 +68,11 @@
 
 ### Join
 
-<img width="955" height="718" alt="image" src="https://github.com/user-attachments/assets/4139d97f-86ed-4d13-b031-f1c26a351b81" />
+<img width="940" height="709" alt="image" src="https://github.com/user-attachments/assets/9777e91e-dd35-427c-8eb7-7754f3edb449" />
 
 ## My Account
 
-<img width="893" height="669" alt="image" src="https://github.com/user-attachments/assets/53853af0-803e-4e4e-aac0-1094945c3da2" />
+<img width="889" height="668" alt="image" src="https://github.com/user-attachments/assets/f6d20746-953d-4012-9d2d-9efb0705e1c3" />
 
 ## Navbar
 
