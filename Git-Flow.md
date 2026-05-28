@@ -4,36 +4,74 @@ config:
   theme: redux-dark-color
 ---
 gitGraph
-  commit id: "Init" tag: "v2026.5.1 (Prod)"
-  branch release-v2
-  checkout release-v2
-  commit id: "Init release-v2"
-  branch feat1
-  commit id: "Début dev feat1"
-  
-  checkout release-v2
-  branch feat2
-  commit id: "Début dev feat2"
-  checkout main
-  branch hotfix
-  commit id: "Fix bug prod"
-  checkout main
-  merge hotfix id: "Merge hotfix prod" tag: "v2026.5.3 (Prod)"
-  checkout release-v2
-  merge main id: "Récupération fix"
-  checkout feat1
-  merge release-v2 id: "Rebase feat1 sur release"
-  commit id: "Suite dev feat1"
-  checkout release-v2
-  merge feat1 id: "Merge feat1"
-  checkout feat2
-  merge release-v2 id: "Rebase feat2 et hotfix sur release"
-  commit id: "Fin dev feat2"
-  checkout release-v2
-  merge feat2 id: "Merge feat2"
-  checkout main
-  merge release-v2 id: "Mise en prod V2" tag: "v2026.5.28 (Prod)"
-  branch release-v3
-  checkout release-v3
-  commit id: "Init release-v3"
+    %% Commit initial sur main taggé v2.1
+    commit id: "last merge commit" tag: "v2.1"
+    
+    %% Création de develop depuis main
+    branch develop
+    checkout develop
+    commit id: "init dev"
+    
+    %% Création de feature 1 et feature 2 depuis develop (qui a maintenant son propre point)
+    branch feature-1
+    checkout develop
+    branch feature-2
+    
+    %% Un commit sur feature 2
+    checkout feature-2
+    commit id: "commit feat2"
+    
+    %% Merge de feature 2 sur develop (squash merge)
+    checkout develop
+    merge feature-2 id: "squash feat2"
+    
+    %% Création de hotfix 1 depuis main
+    checkout main
+    branch hotfix-1
+    checkout hotfix-1
+    commit id: "commit hotfix"
+    
+    %% Merge de hotfix 1 sur main avec tag v2.2
+    checkout main
+    merge hotfix-1 id: "merge commit hotfix" tag: "v2.2"
+    
+    %% Merge de hotfix 1 sur develop
+    checkout develop
+    merge hotfix-1 id: "merge hotfix on dev"
+    
+    %% Un commit sur feature 1
+    checkout feature-1
+    commit id: "commit feat1"
+    
+    %% --- AJOUTS ET CORRECTIONS ---
+    %% Rebase de feature 1 sur develop (Simulé chronologiquement par un commit d'alignement)
+    commit id: "rebase (feat2+hotfix)"
+    
+    %% Merge de feature 1 sur develop (merge commit)
+    checkout develop
+    merge feature-1 id: "squash feat1"
+    %% -----------------------------
+    
+    %% Branche last-feature tirée de develop
+    branch last-feature
+    
+    %% Branche release-v3 (tirée de develop) avec un commit direct (feature 4)
+    checkout develop
+    branch release-v3
+    checkout release-v3
+    commit id: "squash feat4"
+    
+    %% last-feature a un commit, puis est mergée sur develop
+    checkout last-feature
+    commit id: "commit last-feat"
+    checkout develop
+    merge last-feature id: "merge last-feat"
+    
+    %% develop est mergé sur main avec le tag v3.0
+    checkout main
+    merge develop id: "merge commit develop" tag: "v3.0"
+    
+    %% release-v3 est mergée sur develop
+    checkout develop
+    merge release-v3 id: "merge release-v3"
 ```
