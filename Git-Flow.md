@@ -85,8 +85,8 @@ config:
   theme: redux-dark-color
 ---
 gitGraph
-    %% Commit initial sur main taggé v2.1
-    commit id: "last merge commit" tag: "v2.1"
+    %% Commit initial sur main taggé v1.0
+    commit id: "last merge commit" tag: "v1.0"
     
     %% Création de develop depuis main
     branch develop
@@ -112,9 +112,9 @@ gitGraph
     checkout hotfix-1
     commit id: "commit hotfix"
     
-    %% Merge de hotfix 1 sur main avec tag v2.2
+    %% Merge de hotfix 1 sur main avec tag v1.1
     checkout main
-    merge hotfix-1 id: "merge commit hotfix" tag: "v2.2"
+    merge hotfix-1 id: "merge commit hotfix" tag: "v1.1"
     
     %% Merge de hotfix 1 sur develop
     checkout develop
@@ -133,8 +133,8 @@ gitGraph
     merge feature-1 id: "squash feat1"
     %% -----------------------------
     
-    %% Branche last-feature tirée de develop
-    branch last-feature
+    %% Branche feature-3 tirée de develop
+    branch feature-3
     
     %% Branche release-v3 (tirée de develop) avec un commit direct (feature 4)
     checkout develop
@@ -142,17 +142,22 @@ gitGraph
     checkout release-v3
     commit id: "squash feat4"
     
-    %% last-feature a un commit, puis est mergée sur develop
-    checkout last-feature
-    commit id: "commit last-feat"
+    %% feature-3 a un commit, puis est mergée sur develop
+    checkout feature-3
+    commit id: "commit feature-3"
     checkout develop
-    merge last-feature id: "merge last-feat"
+    merge feature-3 id: "squash feat3"
     
-    %% develop est mergé sur main avec le tag v3.0
+    %% develop est mergé sur main avec le tag v2.0
     checkout main
-    merge develop id: "merge commit develop" tag: "v3.0"
+    merge develop id: "merge commit develop" tag: "v2.0"
+    
+    %% --- AJOUT DU REBASE DE RELEASE-V3 ---
+    checkout release-v3
+    commit id: "rebase release-v3"
+    %% -------------------------------------
     
     %% release-v3 est mergée sur develop
     checkout develop
-    merge release-v3 id: "merge release-v3"
+    merge release-v3 id: "merge commit release-v3"
 ```
