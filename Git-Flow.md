@@ -13,7 +13,7 @@ This document outlines the branching strategy, versioning scheme, and deployment
   - Only receives merge commits from `develop`
   - Protected branch with strict merge requirements
 
-- **develop** - Staging/Recette environment
+- **develop** - Staging environment
   - Integration branch for features
   - Receives squash & merge commits from feature branches
   - Continuously deployed to staging environment
