@@ -152,10 +152,9 @@ gitGraph
     checkout main
     merge develop id: "merge commit develop" tag: "v2.0"
     
-    %% --- AJOUT DU REBASE DE RELEASE-V3 ---
+    %% release-v3 rebase develop
     checkout release-v3
-    commit id: "rebase release-v3"
-    %% -------------------------------------
+    commit id: "rebase develop"
     
     %% release-v3 est mergée sur develop
     checkout develop
