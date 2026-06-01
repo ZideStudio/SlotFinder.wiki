@@ -49,9 +49,9 @@ This document outlines the branching strategy, versioning scheme, and deployment
 
 ## Versioning
 
-Format: `[MAJOR.MINOR].[PATCH]`
+Format: `[MAJOR/MINOR].[PATCH]`
 
-- **MAJOR.MINOR** increments: Triggered by features
+- **MAJOR/MINOR** increments: Triggered by features
 - **PATCH** increments: Triggered by fixes, chores, documentation, refactors, CI/CD changes, etc.
 
 Versioning follows semantic versioning principles with automation via GitVersion and semantic-release.
