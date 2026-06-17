@@ -93,6 +93,49 @@ gitGraph
     checkout develop
     commit id: "init dev"
     
+    %% Création de feature 1 et feature 2 depuis develop
+    branch feature-1
+    checkout develop
+    branch feature-2
+    
+    %% Un commit sur feature 2
+    checkout feature-2
+    commit id: "commit feat2"
+    
+    %% Merge de feature 2 sur develop (squash merge)
+    checkout develop
+    merge feature-2 id: "squash feat2"
+    
+    %% Un commit sur feature 1
+    checkout feature-1
+    commit id: "commit feat1"
+    
+    %% Rebase de feature 1 sur develop (Simulé chronologiquement)
+    commit id: "rebase (feat2)"
+    
+    %% Merge de feature 1 sur develop
+    checkout develop
+    merge feature-1 id: "squash feat1"
+    
+    %% develop est mergé sur main avec le tag v2.0
+    checkout main
+    merge develop id: "merge commit develop" tag: "v2.0"
+```
+
+```mermaid
+---
+config:
+  theme: redux-dark-color
+---
+gitGraph
+    %% Commit initial sur main taggé v1.0
+    commit id: "last merge commit" tag: "v1.0"
+    
+    %% Création de develop depuis main
+    branch develop
+    checkout develop
+    commit id: "init dev"
+    
     %% Création de feature 1 et feature 2 depuis develop (qui a maintenant son propre point)
     branch feature-1
     checkout develop
