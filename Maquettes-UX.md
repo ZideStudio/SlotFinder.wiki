@@ -20,7 +20,7 @@
 <img width="919" height="689" alt="image" src="https://github.com/user-attachments/assets/8166afd7-065a-45f3-b16f-6df1671e4ef3" />
 
 <!--- update profile -->
-<img width="917" height="710" alt="image" src="https://github.com/user-attachments/assets/2fbeabe4-8d33-44d8-b1bf-424530a2acb9" />
+<img width="915" height="724" alt="image" src="https://github.com/user-attachments/assets/ac572a42-4dd1-4f68-9187-b4c2193e22f1" />
 
 ## Dashboard
 
