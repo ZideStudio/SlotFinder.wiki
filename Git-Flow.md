@@ -151,17 +151,17 @@ gitGraph
     
     %% Création de hotfix 1 depuis main
     checkout main
-    branch hotfix-1
-    checkout hotfix-1
+    branch hotfix/my-fix-1
+    checkout hotfix/my-fix-1
     commit id: "commit hotfix"
     
     %% Merge de hotfix 1 sur main avec tag v1.1
     checkout main
-    merge hotfix-1 id: "merge commit hotfix" tag: "v1.1"
+    merge hotfix/my-fix-1 id: "merge commit hotfix" tag: "v1.1"
     
     %% Merge de hotfix 1 sur develop
     checkout develop
-    merge hotfix-1 id: "merge hotfix on dev"
+    merge hotfix/my-fix-1 id: "merge hotfix on dev"
     
     %% Un commit sur feature 1
     checkout feature-1
