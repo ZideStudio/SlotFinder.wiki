@@ -21,7 +21,7 @@ Slot Finder permet aux membres d’un groupe de définir leurs créneaux de disp
 Un **utilisateur** doit avoir au minimum :  
 - Email  
 - Username  
-- Avatar (par défaut via Gravatar, sinon scraping depuis le provider si possible)  
+- Avatar (par défaut via Gravatar ou scraping depuis le provider si possible, sinon possibilité d'upload son propre avatar)
 
 ### 📅 Gestion des évènements
 - Création d’un **évènement** (nom* + description + durée minimale d’un créneau (valeur par défaut 1h) + plage de l’évènement* (avec limite de 6 mois))
@@ -47,7 +47,6 @@ Un **utilisateur** doit avoir au minimum :
 - Pouvoir importer les évènements de non disponibilité depuis un calendrier externe (google, outlook, proton, etc...)
 - Revoir la gestion des invitations afin de générer les liens d'invitation plutôt que de passer directement le lien de l'évènement pour le rejoindre
 - Description d'évènement en Wiziwig
-- Permettre d'upload son avatar 
 - Ajouter en fond sur le page Home des bulles style BD avec des phrases du style "On se prévoit quand un ciné ?"
 
 ## 📜 Licence
