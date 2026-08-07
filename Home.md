@@ -49,6 +49,7 @@ Un **utilisateur** doit avoir au minimum :
 - Description d'évènement en Wiziwig
 - Ajouter en fond sur le page Home des bulles style BD avec des phrases du style "On se prévoit quand un ciné ?"
 - Ajouter une checkbox pour sélectionner une journée entière plutôt que de devoir tout le temps renseigner les heures en plus (pour les créneaux de dispo)
+- gérer correctement le changement de termes pour permettre à l'utilisateur d'accéder les nouveaux termes avant de pouvoir accéder à l'application
 
 ## 📜 Licence
 Ce projet est distribué sous licence **MIT**.
