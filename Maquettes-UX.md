@@ -34,19 +34,19 @@
 
 <img width="896" height="715" alt="image" src="https://github.com/user-attachments/assets/97d3c1a7-336b-4331-8d42-be6c569ab96a" />
 
-### Info
+### Edition (by participant)
 
-<img width="942" height="709" alt="image" src="https://github.com/user-attachments/assets/d71f9d7d-f361-4358-98ae-d9105e53c425" />
+<img width="944" height="707" alt="image" src="https://github.com/user-attachments/assets/cb077235-9f66-403e-a0ac-0fd251c8f09b" />
 
 ### Edition (by owner)
 
-<img width="860" height="708" alt="image" src="https://github.com/user-attachments/assets/5beb9421-73cd-485e-b287-95fcf6285443" />
+<img width="861" height="708" alt="image" src="https://github.com/user-attachments/assets/48321762-6bf2-4fcd-999c-daa9920eed19" />
 
 ### Remove validated slot
 
-<img width="903" height="683" alt="image" src="https://github.com/user-attachments/assets/5c175a42-29a2-40bf-bbe9-7f0fc859898a" />
+<img width="954" height="718" alt="image" src="https://github.com/user-attachments/assets/bc23d975-e9ec-404c-a96e-f106eb8986ca" />
 
-<img width="957" height="718" alt="image" src="https://github.com/user-attachments/assets/e8ec50f8-c9ef-436b-b03f-f7b6db5b003c" />
+<img width="903" height="683" alt="image" src="https://github.com/user-attachments/assets/5c175a42-29a2-40bf-bbe9-7f0fc859898a" />
 
 ### Slot View
 
