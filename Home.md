@@ -38,7 +38,7 @@ Un **utilisateur** doit avoir au minimum :
   - Réduire l’intervalle si nécessaire
 
 ## 💡 Idées d’amélioration
-- PRIORITAIRE : faire du SSE sur les mises à jour de dispos des participants (pour recevoir les dispos des autres en temps réel)
+- **PRIORITAIRE** : faire du SSE sur les mises à jour de dispos des participants (pour recevoir les dispos des autres en temps réel)
 - Vue mensuelle du calendrier des dispos, vue par défaut quand durée minimale d'évènement > 1d  (priorité post MVP)
 - **Sondage** pour choisir le créneau de disponibilité commun
 - Définir un **nombre ou pourcentage minimum** de membres pour proposer des créneaux communs (option dans la création d’évènement)
