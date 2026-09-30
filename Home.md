@@ -51,6 +51,7 @@ Un **utilisateur** doit avoir au minimum :
 - Ajouter une checkbox pour sélectionner une journée entière plutôt que de devoir tout le temps renseigner les heures en plus (pour les créneaux de dispo)
 - gérer correctement le changement de termes pour permettre à l'utilisateur d'accéder les nouveaux termes avant de pouvoir accéder à l'application
 - permettre au owner de supprimer des participants présents de l'évènement
+- faire du SSE lors de la validation d'un slot pour l'évènement
 
 ## 📜 Licence
 Ce projet est distribué sous licence **MIT**.
